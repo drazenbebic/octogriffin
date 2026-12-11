@@ -1,3 +1,3 @@
 export const supportEmail = () => {
-  return 'hello@octogriffin.com';
+  return process.env.NEXT_PUBLIC_SUPPORT_EMAIL || '';
 };
