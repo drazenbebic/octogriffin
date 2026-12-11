@@ -16,13 +16,13 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "eslint": "^10.13.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
-    "knip": "^6.43.0",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10"
+    "knip": "^6.55.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2"
   },
   "packageManager": "pnpm@11.5.0"
 }
