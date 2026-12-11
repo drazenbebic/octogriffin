@@ -9,3 +9,8 @@ allowBuilds:
   prisma: true
   sharp: true
   unrs-resolver: true
+# shortcut: forces patched transitive versions (effect via prisma, glob/minimatch via jest); drop each once prisma and jest ship them
+overrides:
+  effect: ^3.22.1
+  glob: ^14.0.6
+  minimatch@>=7: ^11.0.8
