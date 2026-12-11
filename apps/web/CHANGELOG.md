@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.12.4](https://github.com/drazenbebic/octogriffin/compare/web-v0.12.3...web-v0.12.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **web:** use the current contact email in search engine data ([#247](https://github.com/drazenbebic/octogriffin/issues/247)) ([567fb1a](https://github.com/drazenbebic/octogriffin/commit/567fb1ab7978bb023ec76753372cd8c81337b96f))
+
+
+### Performance Improvements
+
+* **web:** shrink the link preview image so it loads faster ([#249](https://github.com/drazenbebic/octogriffin/issues/249)) ([84daea3](https://github.com/drazenbebic/octogriffin/commit/84daea33fc9bf70a184c36102843be8b0d25b7d3))
+
 ## [0.12.3](https://github.com/drazenbebic/octogriffin/compare/web-v0.12.2...web-v0.12.3) (2026-10-29)
 
 
