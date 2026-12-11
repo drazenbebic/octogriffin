@@ -3,6 +3,7 @@ import type { HowToStep, Organization, Person } from 'schema-dts';
 import { absoluteUrl, pageUrl } from '@/seo/pageCatalog';
 import { githubAppUrl } from '@/utils/githubAppUrl';
 import { githubRepositoryUrl } from '@/utils/githubRepositoryUrl';
+import { supportEmail } from '@/utils/supportEmail';
 
 export const AUTHOR_PERSON: Person = {
   '@type': 'Person',
@@ -44,7 +45,7 @@ export const OCTOGRIFFIN_ORG: Organization = {
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer support',
-    email: 'octogriffin@bebic.dev',
+    email: supportEmail(),
   },
   logo: {
     '@type': 'ImageObject',
